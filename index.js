@@ -3,7 +3,12 @@
  * @returns {number} the length of the array
  */
 function getLength(numbers) {
-  // TODO
+  // let length = 0;
+  // for(let i =0; i < numbers.length; i++){
+  //   length += 1;
+  // }
+  // return length;
+  return numbers.length;
 }
 
 /**
@@ -11,7 +16,11 @@ function getLength(numbers) {
  * @returns {number} the sum of the numbers
  */
 function getSum(numbers) {
-  // TODO
+  let total = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    total += numbers[i];
+  }
+  return total;
 }
 
 /**
@@ -19,7 +28,11 @@ function getSum(numbers) {
  * @returns {number} the mean of the numbers
  */
 function getMean(numbers) {
-  // TODO
+  if (!numbers.length) {
+    alert("must put in at least 1 number");
+    return;
+  }
+  return getSum(numbers) / getLength(numbers);
 }
 
 /**
@@ -27,7 +40,13 @@ function getMean(numbers) {
  * @returns {number} the smallest of the numbers
  */
 function getMin(numbers) {
-  // TODO
+  let number = numbers[0];
+  for (let i = 0; i < numbers.length; i++) {
+    if (number > numbers[i]) {
+      number = numbers[i];
+    }
+  }
+  return number;
 }
 
 /**
@@ -35,7 +54,13 @@ function getMin(numbers) {
  * @returns {number} the largest of the numbers
  */
 function getMax(numbers) {
-  // TODO
+  let number = numbers[0];
+  for (let i = 0; i < numbers.length; i++) {
+    if (number < numbers[i]) {
+      number = numbers[i];
+    }
+  }
+  return number;
 }
 
 /**
@@ -43,7 +68,7 @@ function getMax(numbers) {
  * @returns {number} the range of the numbers (max - min)
  */
 function getRange(numbers) {
-  // TODO
+  return getMax(numbers) - getMin(numbers);
 }
 
 /**
@@ -51,7 +76,13 @@ function getRange(numbers) {
  * @returns {number[]} the even numbers in the array
  */
 function getEvens(numbers) {
-  // TODO
+  const number = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 === 0) {
+      number.push(numbers[i]);
+    }
+  }
+  return number;
 }
 
 /**
@@ -59,7 +90,13 @@ function getEvens(numbers) {
  * @returns {number[]} the odd numbers in the array
  */
 function getOdds(numbers) {
-  // TODO
+  const number = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 !== 0) {
+      number.push(numbers[i]);
+    }
+  }
+  return number;
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
